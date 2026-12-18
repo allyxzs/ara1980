@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="458" viewBox="0 0 720 458">
+<rect width="720" height="458" fill="#0b0f17"/>
+<text x="24" y="34" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e8edf5">Target Brix midpoint by variety</text>
+<text x="24" y="78" font-family="sans-serif" font-size="15" fill="#9fb0c7">cabernet sauvignon</text>
+<rect x="190" y="56" width="435.5" height="34" rx="8" fill="#f59e0b"/>
+<text x="635.5" y="78" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">24</text>
+<text x="24" y="126" font-family="sans-serif" font-size="15" fill="#9fb0c7">merlot</text>
+<rect x="190" y="104" width="426.4" height="34" rx="8" fill="#f59e0b"/>
+<text x="626.4" y="126" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">23.5</text>
+<text x="24" y="174" font-family="sans-serif" font-size="15" fill="#9fb0c7">chardonnay</text>
+<rect x="190" y="152" width="399.2" height="34" rx="8" fill="#f59e0b"/>
+<text x="599.2" y="174" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">22</text>
+<text x="24" y="222" font-family="sans-serif" font-size="15" fill="#9fb0c7">pinot noir</text>
+<rect x="190" y="200" width="417.3" height="34" rx="8" fill="#f59e0b"/>
+<text x="617.3" y="222" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">23</text>
+<text x="24" y="270" font-family="sans-serif" font-size="15" fill="#9fb0c7">syrah</text>
+<rect x="190" y="248" width="440.0" height="34" rx="8" fill="#f59e0b"/>
+<text x="640.0" y="270" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">24.25</text>
+<text x="24" y="318" font-family="sans-serif" font-size="15" fill="#9fb0c7">sauvignon blanc</text>
+<rect x="190" y="296" width="390.1" height="34" rx="8" fill="#f59e0b"/>
+<text x="590.1" y="318" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">21.5</text>
+<text x="24" y="366" font-family="sans-serif" font-size="15" fill="#9fb0c7">riesling</text>
+<rect x="190" y="344" width="367.4" height="34" rx="8" fill="#f59e0b"/>
+<text x="567.4" y="366" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">20.25</text>
+<text x="24" y="414" font-family="sans-serif" font-size="15" fill="#9fb0c7">malbec</text>
+<rect x="190" y="392" width="435.5" height="34" rx="8" fill="#f59e0b"/>
+<text x="635.5" y="414" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">24</text>
+</svg>
